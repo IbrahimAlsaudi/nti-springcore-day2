@@ -34,14 +34,14 @@
 
 **BetterPaymentService**
 - Has no dependencies.
-- A custom bean annotated with `@BetterService`.
+- A custom bean annotated with `@BetterPayment`.
 - Represents an alternative payment handler that is assumed to be better than Fawry.
 - Contains a `pay()` method.
 
 ### 5. Custom Annotation
 
-**@BetterService**
-- A custom annotation created to identify the alternative payment service.
+**@BetterPayment**
+- A custom annotation created to identify the alternative payment method.
 - Used in `AppConfig` as part of the component scanning configuration.
 
 ### 6. Configuration
